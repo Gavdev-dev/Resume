@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploring Utah's National Parks | From-Scratch Page</title>
+    <link rel="stylesheet" href="css/scratch.css">
+</head>
+<body>
+
+    <!-- Anchor target for top of page -->
+    <div id="top"></div>
+
+    <!-- DIV 1: Navigation Bar -->
+    <div class="top-nav">
+        <div class="site-brand">Mighty 5 &amp; Beyond</div>
+        <div class="nav-links">
+            <a href="#checklist">Packing List</a>
+            <a href="#video">Trail Video</a>
+            <a href="#data">Tableau Data</a>
+            <a href="app.html">Play Mini-App</a>
+            <a href="index.html">&larr; Back to Résumé</a>
+        </div>
+    </div>
+
+    <!-- DIV 2: Hero Banner -->
+    <div class="hero-banner">
+        <h1>Exploring Utah's National Parks</h1>
+        <p>From towering red rock arches to deep sandstone canyons, here is a guide to my favorite outdoor adventures across the American Southwest.</p>
+    </div>
+
+    <!-- DIV 3: Main Content Block (Image + Nested Lists) -->
+    <div class="content-box" id="checklist">
+        <h2>Iconic Canyon Views &amp; Trip Planning</h2>
+        <p>
+            Southern Utah is home to five world-famous national parks—Zion, Bryce Canyon, Arches, Canyonlands, and Capitol Reef. Planning ahead makes every early-morning sunrise hike safe and unforgettable.
+        </p>
+
+        <img class="feature-img"
+             src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80"
+             alt="Desert highway leading toward dramatic red rock formations">
+        <div class="img-caption">Open desert roads winding through red rock country at golden hour.</div>
+
+        <h3>Ordered Itinerary with Embedded Gear Checklist</h3>
+        <ol>
+            <li><strong>Zion National Park (Day 1–2)</strong>
+                <ul>
+                    <li>Pack at least 3 liters of water per person</li>
+                    <li>Bring grippy trail shoes or water socks for The Narrows</li>
+                    <li>Download offline park shuttle maps</li>
+                </ul>
+            </li>
+            <li><strong>Bryce Canyon National Park (Day 3)</strong>
+                <ul>
+                    <li>Pack a warm fleece jacket (elevation exceeds 8,000 ft)</li>
+                    <li>Bring a headlamp for sunrise at Inspiration Point</li>
+                    <li>Carry trekking poles for the Navajo Loop switchbacks</li>
+                </ul>
+            </li>
+            <li><strong>Arches &amp; Canyonlands (Day 4–5)</strong>
+                <ul>
+                    <li>Apply reef-safe sunscreen and wear a wide-brim hat</li>
+                    <li>Pack salty snacks and electrolyte packets</li>
+                    <li>Charge camera batteries for Delicate Arch sunset</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <!-- DIV 4: Embedded YouTube Video -->
+    <div class="content-box" id="video">
+        <h2>Featured Utah Park Video</h2>
+        <p>
+            Take a visual tour of desert canyons, sand dunes, and reservoirs across Utah.
+        </p>
+        <div class="video-wrapper">
+            <iframe
+                src="https://www.youtube.com/embed/zjxw5JvtYFQ"
+                title="TOP 10 STATE PARKS IN UTAH YOU NEED TO VISIT!"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <!-- DIV 5: Live Interactive Tableau Visualization -->
+    <div class="content-box" id="data">
+        <h2>Interactive National Parks Data (Tableau)</h2>
+        <p>
+            Explore the interactive dashboard below. Hover over charts and use the controls to inspect the data.
+        </p>
+        <div class="tableau-container">
+            <div class='tableauPlaceholder' id='viz1797550572006' style='position: relative'>
+                <noscript><a href='#'><img alt='Dashboard 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;ZR&#47;ZRSS5Q545&#47;1_rss.png' style='border: none' /></a></noscript>
+                <object class='tableauViz' style='display:none;'>
+                    <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                    <param name='embed_code_version' value='3' />
+                    <param name='path' value='shared&#47;ZRSS5Q545' />
+                    <param name='toolbar' value='yes' />
+                    <param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;ZR&#47;ZRSS5Q545&#47;1.png' />
+                    <param name='animate_transition' value='yes' />
+                    <param name='display_static_image' value='yes' />
+                    <param name='display_spinner' value='yes' />
+                    <param name='display_overlay' value='yes' />
+                    <param name='display_count' value='yes' />
+                    <param name='language' value='en-US' />
+                </object>
+            </div>
+            <script type='text/javascript'>
+                var divElement = document.getElementById('viz1797550572006');
+                var vizElement = divElement.getElementsByTagName('object')[0];
+                if ( divElement.offsetWidth > 800 ) {
+                    vizElement.style.width = '720px';
+                    vizElement.style.height = '1187px';
+                } else if ( divElement.offsetWidth > 500 ) {
+                    vizElement.style.width = '720px';
+                    vizElement.style.height = '1187px';
+                } else {
+                    vizElement.style.width = '100%';
+                    vizElement.style.height = '1427px';
+                }
+                var scriptElement = document.createElement('script');
+                scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                vizElement.parentNode.insertBefore(scriptElement, vizElement);
+            </script>
+        </div>
+    </div>
+
+    <!-- DIV 6: Footer with On-Page Anchor -->
+    <div class="scratch-footer">
+        <p><a href="#top">&uarr; Back to Top</a> | <a href="app.html">Try the Trail Trivia App</a> | <a href="index.html">Return to Professional Résumé</a></p>
+    </div>
+
+</body>
+</html>
